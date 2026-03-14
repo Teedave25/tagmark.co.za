@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tagmarkprojects.co.za/sitemap.xml
